@@ -1,0 +1,1 @@
+add_executable(p_66 p_66.cpp)

@@ -1,0 +1,1 @@
+add_executable(josephus_queries josephus_queries.cpp)
