@@ -13,11 +13,11 @@ def solve_p1(input: str) -> int:
             if grid[i][j] == TREENT:
                 continue
             # if tree, pretend this is the top left corner and iterate all possible squares
-            for side in range(y - i):
+            for side in range(1, y - i):
                 sq = [(i, j), (i + side, j), (i, j + side), (i + side, j + side)]
                 # grid of coords as squares have equal side lengths
                 for cy, cx in sq:
-                    if cx >= x or cy >= y:
+                    if cx >= x:
                         break
                     if grid[cy][cx] == TREENT:
                         break
