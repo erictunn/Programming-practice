@@ -1,4 +1,4 @@
-# Programminig practice
+# Programming practice
 
 This is a collection of all the puzzles and challenges I have done in python or C++ to improve my programming skills.  
 The original 'Advent of Code' puzzles I wrote solutions for, in python, introduced me to the basics of the language.  
